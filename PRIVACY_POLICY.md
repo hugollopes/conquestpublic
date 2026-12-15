@@ -1,32 +1,29 @@
-# Privacy Policy for Infinite Conquesquest
+# Privacy Policy — Infinite Conquest
 
-**Last updated: November 21, 2025**
+**Last updated:** December 15, 2026  
+**Developer:** Hugo Lopes (`HugoLLopes`)  
+**Package:** `com.conquest.simulator`  
+**Contact:** hugo.conquest.game@gmail.com
 
-## Information Collection and Use
+## Summary
 
-Infinite Conquesquest ("the App") does not collect, store, or transmit any personal information or user data. The App operates entirely offline on your device.
+Infinite Conquest is a standalone, offline strategy and empire simulation game. **We do not collect, transmit, store, or share any personal or sensitive user data.**
 
-## Data Storage
+## Data Collection & Permissions
 
-All game data (game state, progress, settings) is stored locally on your device only. This data never leaves your device and is not transmitted to any servers or third parties.
-
-## Third-Party Services
-
-The App does not use any third-party services, analytics tools, or advertising networks.
+- **No Personal Data Collected:** Infinite Conquest does not require an account, login, or registration, and does not collect names, email addresses, identifiers, location data, or usage analytics.
+- **No Network Access:** The current release does not request internet permission and operates entirely locally on your device.
+- **No Advertising or Third-Party Tracking SDKs (Current Release):** The current release does not integrate third-party advertising, analytics, crash-reporting, or tracking SDKs.
+- **Local Saves:** Game progress, settings, and exported save files remain strictly on your device under your control.
 
 ## Children's Privacy
 
-The App does not collect any information from anyone, including children under the age of 13.
+Infinite Conquest is intended for players aged 16 and over and does not knowingly collect personal information from children under the age of 13 (or the applicable age of digital consent in your jurisdiction).
 
-## Changes to This Privacy Policy
+## Changes to This Policy
 
-We may update our Privacy Policy from time to time. Any changes will be posted on this page with an updated revision date.
+If future updates introduce optional advertising, in-app purchases, or online features, this Privacy Policy will be updated before those features are released, and required user consent controls will be provided in-app.
 
-## Contact Us
+## Contact
 
-If you have any questions about this Privacy Policy, please contact us at:
-- Email: [Your email address]
-
----
-
-This privacy policy applies to the Infinite Conquesquest mobile application.
+If you have any questions about this Privacy Policy, contact **hugo.conquest.game@gmail.com**.
